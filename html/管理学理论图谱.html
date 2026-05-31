@@ -1,0 +1,3650 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>管理学理论图谱 - MISQ/ISR/JMIS/JAIS (2015-2025)</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif; background:linear-gradient(135deg,#0f172a,#1e293b); color:#e2e8f0; min-height:100vh; }
+.hdr { text-align:center; padding:24px 20px 18px; border-bottom:1px solid rgba(255,255,255,0.06); }
+.hdr h1 { font-size:2rem; background:linear-gradient(90deg,#60a5fa,#a78bfa,#f472b6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+.hdr .sub { color:#64748b; font-size:.9rem; margin-top:4px; }
+.stats { display:flex; justify-content:center; gap:28px; margin-top:14px; flex-wrap:wrap; }
+.stats .i { text-align:center; }
+.stats .v { font-size:1.5rem; font-weight:700; color:#60a5fa; }
+.stats .l { font-size:.75rem; color:#475569; }
+.grid { display:grid; grid-template-columns:280px 1fr 340px; gap:14px; padding:14px; max-width:1500px; margin:0 auto; min-height:80vh; }
+.pnl { background:rgba(30,41,59,.7); border-radius:12px; padding:14px; border:1px solid rgba(255,255,255,.06); }
+.pnl h2 { font-size:.95rem; font-weight:600; color:#f1f5f9; margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid rgba(255,255,255,.06); }
+.sbox { width:100%; padding:7px 11px; border-radius:7px; border:1px solid rgba(255,255,255,.1); background:rgba(15,23,42,.6); color:#e2e8f0; font-size:.88rem; margin-bottom:8px; outline:none; }
+.sbox:focus { border-color:#60a5fa; }
+.sbox::placeholder { color:#475569; }
+.vl { max-height:66vh; overflow-y:auto; }
+.vi { padding:7px 9px; margin:2px 0; border-radius:7px; cursor:pointer; display:flex; justify-content:space-between; align-items:center; transition:background .12s; font-size:.85rem; }
+.vi:hover { background:rgba(96,165,250,.12); }
+.vi.on { background:rgba(96,165,250,.22); border-left:3px solid #60a5fa; }
+.vi .c { background:rgba(96,165,250,.18); color:#93c5fd; padding:1px 6px; border-radius:8px; font-size:.72rem; }
+.vi .zh { font-size:.75rem; color:#64748b; margin-top:2px; }
+.empty { text-align:center; padding:40px 16px; color:#475569; }
+.empty .ic { font-size:2.2rem; margin-bottom:8px; }
+.det h3 { margin-bottom:10px; }
+.sec { margin-bottom:14px; }
+.st { font-size:.82rem; font-weight:600; color:#94a3b8; margin-bottom:6px; }
+.tc { background:rgba(96,165,250,.07); border-radius:9px; padding:10px; margin-bottom:6px; border-left:3px solid #60a5fa; cursor:pointer; transition:background .12s; }
+.tc:hover { background:rgba(96,165,250,.14); }
+.tc h4 { color:#f1f5f9; font-size:.88rem; margin-bottom:2px; }
+.tc .m { font-size:.78rem; color:#64748b; }
+.tc .zh { font-size:.78rem; color:#94a3b8; margin-top:3px; font-style:italic; }
+.mi { padding:6px 9px; margin:2px 0; border-radius:7px; font-size:.82rem; }
+.mi.md { background:rgba(52,211,153,.07); border-left:3px solid #34d399; }
+.mi.mo { background:rgba(251,146,60,.07); border-left:3px solid #fb923c; }
+.bdg { display:inline-block; padding:1px 6px; border-radius:7px; font-size:.68rem; font-weight:500; margin-right:3px; }
+.bdg.md { background:rgba(52,211,153,.18); color:#34d399; }
+.bdg.mo { background:rgba(251,146,60,.18); color:#fb923c; }
+.bdg.th { background:rgba(96,165,250,.18); color:#93c5fd; }
+.tags { display:flex; flex-wrap:wrap; gap:4px; }
+.tags .bdg { cursor:pointer; }
+.tags .bdg:hover { filter:brightness(1.3); }
+.nw { position:relative; height:520px; overflow:hidden; background:rgba(15,23,42,.35); border-radius:9px; }
+.nw svg { width:100%; height:100%; }
+.nn { cursor:pointer; }
+.nn:hover { opacity:.8; }
+.nn circle { transition:stroke-width .12s,stroke .12s; }
+.nn.hl circle { stroke-width:4; stroke:#fbbf24 !important; }
+.nl { stroke:rgba(96,165,250,.18); }
+.tip { position:fixed; background:rgba(15,23,42,.95); border:1px solid rgba(255,255,255,.12); border-radius:7px; padding:7px 11px; font-size:.8rem; pointer-events:none; z-index:999; opacity:0; transition:opacity .12s; max-width:300px; }
+::-webkit-scrollbar { width:5px; }
+::-webkit-scrollbar-thumb { background:rgba(100,116,139,.35); border-radius:3px; }
+@media(max-width:1100px){ .grid{grid-template-columns:1fr;} .nw{height:380px;} }
+</style>
+</head>
+<body>
+<div class="hdr">
+<h1>📊 管理学理论图谱</h1>
+<div class="sub">MISQ · ISR · JMIS · JAIS ｜ 2015–2025 ｜ 800篇论文 · 22个理论 · 43个变量</div>
+<div class="stats">
+<div class="i"><div class="v">800</div><div class="l">论文</div></div>
+<div class="i"><div class="v" id="st">0</div><div class="l">理论</div></div>
+<div class="i"><div class="v" id="sv">0</div><div class="l">变量</div></div>
+<div class="i"><div class="v">4</div><div class="l">顶刊</div></div>
+</div>
+</div>
+<div class="grid">
+<div class="pnl">
+<h2>🔍 核心变量（点击查看详情）</h2>
+<input class="sbox" id="sb" placeholder="搜索变量（中英文）…">
+<div class="vl" id="vl"></div>
+</div>
+<div class="pnl">
+<h2>🕸️ 理论–变量关系网络</h2>
+<div class="nw" id="net"></div>
+</div>
+<div class="pnl">
+<h2>📋 详情面板</h2>
+<div id="det"><div class="empty"><div class="ic">👆</div>点击左侧变量或图中节点<br>查看理论、中介、调节关系</div></div>
+</div>
+</div>
+<div class="tip" id="tip"></div>
+<script>
+const D={
+  "metadata": {
+    "total_papers": 800,
+    "papers_with_theory": 253,
+    "journals": [
+      "MISQ",
+      "ISR",
+      "JMIS",
+      "JAIS"
+    ],
+    "period": "2015-2025"
+  },
+  "theories": {
+    "Trust Theory": {
+      "paper_count": 41,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2023
+      ],
+      "top_variables": [
+        [
+          "trust",
+          33
+        ],
+        [
+          "performance",
+          9
+        ],
+        [
+          "satisfaction",
+          5
+        ],
+        [
+          "adoption",
+          5
+        ],
+        [
+          "innovation",
+          3
+        ],
+        [
+          "information quality",
+          3
+        ],
+        [
+          "perceived risk",
+          3
+        ],
+        [
+          "social presence",
+          2
+        ],
+        [
+          "complexity",
+          2
+        ],
+        [
+          "social influence",
+          2
+        ],
+        [
+          "subjective norm",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "trusting beliefs",
+          1
+        ],
+        [
+          "perceived transparency",
+          1
+        ]
+      ],
+      "mediation_papers": 9,
+      "moderation_papers": 6,
+      "top_mediator_candidates": [
+        [
+          "trust",
+          5
+        ],
+        [
+          "information quality",
+          2
+        ],
+        [
+          "satisfaction",
+          2
+        ],
+        [
+          "performance",
+          2
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "social presence",
+          1
+        ],
+        [
+          "subjective norm",
+          1
+        ],
+        [
+          "trusting beliefs",
+          1
+        ],
+        [
+          "perceived transparency",
+          1
+        ],
+        [
+          "computer self-efficacy",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "trust",
+          5
+        ],
+        [
+          "satisfaction",
+          2
+        ],
+        [
+          "performance",
+          2
+        ],
+        [
+          "social presence",
+          1
+        ],
+        [
+          "information quality",
+          1
+        ],
+        [
+          "computer self-efficacy",
+          1
+        ],
+        [
+          "productivity",
+          1
+        ]
+      ],
+      "core_variables": [
+        "benevolence",
+        "integrity",
+        "competence",
+        "trust",
+        "risk",
+        "intention"
+      ],
+      "zh_description": "信任理论 - 信任由能力、善意、诚信三维度构成"
+    },
+    "Resource-Based View (RBV)": {
+      "paper_count": 42,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2022
+      ],
+      "top_variables": [
+        [
+          "innovation",
+          11
+        ],
+        [
+          "performance",
+          8
+        ],
+        [
+          "usage",
+          5
+        ],
+        [
+          "adoption",
+          4
+        ],
+        [
+          "complexity",
+          2
+        ],
+        [
+          "productivity",
+          1
+        ],
+        [
+          "platform governance",
+          1
+        ],
+        [
+          "top management support",
+          1
+        ],
+        [
+          "flow",
+          1
+        ]
+      ],
+      "mediation_papers": 12,
+      "moderation_papers": 10,
+      "top_mediator_candidates": [
+        [
+          "performance",
+          3
+        ],
+        [
+          "usage",
+          3
+        ],
+        [
+          "innovation",
+          2
+        ],
+        [
+          "platform governance",
+          1
+        ],
+        [
+          "top management support",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "innovation",
+          3
+        ],
+        [
+          "performance",
+          2
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "top management support",
+          1
+        ],
+        [
+          "usage",
+          1
+        ]
+      ],
+      "core_variables": [
+        "resources",
+        "capabilities",
+        "competitive advantage",
+        "firm performance"
+      ],
+      "zh_description": "资源基础观 - 企业独特资源决定竞争优势"
+    },
+    "Protection Motivation Theory (PMT)": {
+      "paper_count": 9,
+      "journals": [
+        "JMIS",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2022
+      ],
+      "top_variables": [
+        [
+          "performance",
+          2
+        ],
+        [
+          "subjective norm",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "mediation_papers": 2,
+      "moderation_papers": 2,
+      "top_mediator_candidates": [
+        [
+          "performance",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [],
+      "core_variables": [
+        "perceived severity",
+        "perceived vulnerability",
+        "response efficacy",
+        "self-efficacy",
+        "protection motivation"
+      ],
+      "zh_description": "保护动机理论 - 威胁评估和应对评估驱动保护行为"
+    },
+    "Theory of Planned Behavior (TPB)": {
+      "paper_count": 4,
+      "journals": [
+        "JMIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2021
+      ],
+      "top_variables": [
+        [
+          "subjective norm",
+          2
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "information quality",
+          1
+        ],
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "mediation_papers": 1,
+      "moderation_papers": 1,
+      "top_mediator_candidates": [
+        [
+          "trust",
+          1
+        ],
+        [
+          "information quality",
+          1
+        ],
+        [
+          "subjective norm",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "knowledge sharing",
+          1
+        ]
+      ],
+      "core_variables": [
+        "attitude",
+        "subjective norm",
+        "perceived behavioral control",
+        "behavioral intention",
+        "behavior"
+      ],
+      "zh_description": "计划行为理论 - 态度、主观规范和感知控制决定行为意向"
+    },
+    "Expectation-Confirmation Model (ECM)": {
+      "paper_count": 12,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2023
+      ],
+      "top_variables": [
+        [
+          "confirmation",
+          11
+        ],
+        [
+          "usage",
+          2
+        ],
+        [
+          "service quality",
+          1
+        ],
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "perceived usefulness",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "mediation_papers": 2,
+      "moderation_papers": 2,
+      "top_mediator_candidates": [
+        [
+          "confirmation",
+          2
+        ],
+        [
+          "perceived usefulness",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "confirmation",
+          2
+        ],
+        [
+          "usage",
+          1
+        ]
+      ],
+      "core_variables": [
+        "perceived usefulness",
+        "confirmation",
+        "satisfaction",
+        "continuance intention"
+      ],
+      "zh_description": "期望确认模型 - 解释用户持续使用意愿的理论"
+    },
+    "Diffusion of Innovation (DOI)": {
+      "paper_count": 83,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2024
+      ],
+      "top_variables": [
+        [
+          "complexity",
+          27
+        ],
+        [
+          "performance",
+          15
+        ],
+        [
+          "innovation",
+          10
+        ],
+        [
+          "adoption",
+          7
+        ],
+        [
+          "trust",
+          5
+        ],
+        [
+          "flow",
+          4
+        ],
+        [
+          "engagement",
+          4
+        ],
+        [
+          "digital transformation",
+          3
+        ],
+        [
+          "usage",
+          3
+        ],
+        [
+          "social influence",
+          3
+        ],
+        [
+          "satisfaction",
+          3
+        ],
+        [
+          "compatibility",
+          2
+        ],
+        [
+          "network effects",
+          2
+        ],
+        [
+          "relative advantage",
+          2
+        ],
+        [
+          "knowledge sharing",
+          2
+        ]
+      ],
+      "mediation_papers": 17,
+      "moderation_papers": 9,
+      "top_mediator_candidates": [
+        [
+          "complexity",
+          5
+        ],
+        [
+          "innovation",
+          4
+        ],
+        [
+          "digital transformation",
+          2
+        ],
+        [
+          "flow",
+          2
+        ],
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "network effects",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "performance",
+          3
+        ],
+        [
+          "innovation",
+          3
+        ],
+        [
+          "complexity",
+          2
+        ],
+        [
+          "task characteristics",
+          1
+        ],
+        [
+          "effort expectancy",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "price value",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "usage",
+          1
+        ]
+      ],
+      "core_variables": [
+        "relative advantage",
+        "compatibility",
+        "complexity",
+        "trialability",
+        "observability",
+        "adoption"
+      ],
+      "zh_description": "创新扩散理论 - 解释新思想和技术如何在社会中传播"
+    },
+    "Signaling Theory": {
+      "paper_count": 20,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2023
+      ],
+      "top_variables": [
+        [
+          "performance",
+          7
+        ],
+        [
+          "innovation",
+          4
+        ],
+        [
+          "adoption",
+          2
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "network effects",
+          1
+        ]
+      ],
+      "mediation_papers": 8,
+      "moderation_papers": 3,
+      "top_mediator_candidates": [
+        [
+          "performance",
+          4
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "network effects",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [],
+      "core_variables": [
+        "signal quality",
+        "signal credibility",
+        "perceived quality"
+      ],
+      "zh_description": "信号理论 - 信息优势方通过信号向劣势方传递质量信息"
+    },
+    "Social Presence Theory": {
+      "paper_count": 7,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2023
+      ],
+      "top_variables": [
+        [
+          "social presence",
+          7
+        ],
+        [
+          "trust",
+          2
+        ],
+        [
+          "loyalty",
+          1
+        ],
+        [
+          "user satisfaction",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ]
+      ],
+      "mediation_papers": 2,
+      "moderation_papers": 1,
+      "top_mediator_candidates": [
+        [
+          "social presence",
+          2
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "loyalty",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "trust",
+          1
+        ],
+        [
+          "social presence",
+          1
+        ]
+      ],
+      "core_variables": [
+        "social presence",
+        "intimacy",
+        "immediacy",
+        "media choice"
+      ],
+      "zh_description": "社会临场感理论 - 媒介使用户感受他人存在的程度"
+    },
+    "Social Exchange Theory": {
+      "paper_count": 7,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2018
+      ],
+      "top_variables": [
+        [
+          "perceived privacy",
+          1
+        ],
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "perceived risk",
+          1
+        ],
+        [
+          "relative advantage",
+          1
+        ]
+      ],
+      "mediation_papers": 1,
+      "moderation_papers": 2,
+      "top_mediator_candidates": [],
+      "top_moderator_candidates": [
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "core_variables": [
+        "perceived benefits",
+        "perceived costs",
+        "trust",
+        "commitment",
+        "reciprocity"
+      ],
+      "zh_description": "社会交换理论 - 人际关系基于成本-收益的理性交换"
+    },
+    "Institutional Theory": {
+      "paper_count": 11,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2020
+      ],
+      "top_variables": [
+        [
+          "performance",
+          2
+        ],
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "digital transformation",
+          1
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ]
+      ],
+      "mediation_papers": 5,
+      "moderation_papers": 1,
+      "top_mediator_candidates": [
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "digital transformation",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ]
+      ],
+      "core_variables": [
+        "coercive pressure",
+        "mimetic pressure",
+        "normative pressure",
+        "institutional isomorphism",
+        "adoption"
+      ],
+      "zh_description": "制度理论 - 组织行为受合法性追求和制度压力影响"
+    },
+    "Social Cognitive Theory (SCT)": {
+      "paper_count": 9,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2016,
+        2022
+      ],
+      "top_variables": [
+        [
+          "satisfaction",
+          2
+        ],
+        [
+          "computer self-efficacy",
+          2
+        ],
+        [
+          "performance",
+          2
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "flow",
+          1
+        ],
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "productivity",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "perceived enjoyment",
+          1
+        ]
+      ],
+      "mediation_papers": 4,
+      "moderation_papers": 4,
+      "top_mediator_candidates": [
+        [
+          "performance",
+          2
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "flow",
+          1
+        ],
+        [
+          "computer self-efficacy",
+          1
+        ],
+        [
+          "productivity",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "computer self-efficacy",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "productivity",
+          1
+        ]
+      ],
+      "core_variables": [
+        "self-efficacy",
+        "outcome expectations",
+        "behavior"
+      ],
+      "zh_description": "社会认知理论 - 强调个人、行为、环境三元交互"
+    },
+    "DeLone & McLean IS Success": {
+      "paper_count": 9,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2019
+      ],
+      "top_variables": [
+        [
+          "information quality",
+          8
+        ],
+        [
+          "trust",
+          4
+        ],
+        [
+          "system quality",
+          3
+        ],
+        [
+          "adoption",
+          2
+        ],
+        [
+          "subjective norm",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "perceived risk",
+          1
+        ]
+      ],
+      "mediation_papers": 2,
+      "moderation_papers": 2,
+      "top_mediator_candidates": [
+        [
+          "trust",
+          2
+        ],
+        [
+          "information quality",
+          2
+        ],
+        [
+          "subjective norm",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "information quality",
+          2
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "perceived risk",
+          1
+        ],
+        [
+          "system quality",
+          1
+        ]
+      ],
+      "core_variables": [
+        "system quality",
+        "information quality",
+        "service quality",
+        "use",
+        "user satisfaction",
+        "net benefits"
+      ],
+      "zh_description": "DeLone & McLean信息系统成功模型 - 评估IS成功的综合框架"
+    },
+    "Technology Acceptance Model (TAM)": {
+      "paper_count": 12,
+      "journals": [
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2019
+      ],
+      "top_variables": [
+        [
+          "innovation",
+          3
+        ],
+        [
+          "perceived usefulness",
+          3
+        ],
+        [
+          "adoption",
+          3
+        ],
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "perceived ease of use",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "mediation_papers": 3,
+      "moderation_papers": 1,
+      "top_mediator_candidates": [
+        [
+          "perceived ease of use",
+          1
+        ],
+        [
+          "perceived usefulness",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "perceived ease of use",
+          1
+        ]
+      ],
+      "core_variables": [
+        "perceived usefulness",
+        "perceived ease of use",
+        "attitude",
+        "behavioral intention",
+        "actual use"
+      ],
+      "zh_description": "技术接受模型 - 解释用户为何接受或拒绝信息技术的经典理论"
+    },
+    "Elaboration Likelihood Model (ELM)": {
+      "paper_count": 4,
+      "journals": [
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2015,
+        2021
+      ],
+      "top_variables": [],
+      "mediation_papers": 0,
+      "moderation_papers": 0,
+      "top_mediator_candidates": [],
+      "top_moderator_candidates": [],
+      "core_variables": [
+        "argument quality",
+        "source credibility",
+        "elaboration likelihood",
+        "attitude change"
+      ],
+      "zh_description": "精细加工可能性模型 - 中心路径和边缘路径的说服机制"
+    },
+    "Cognitive Load Theory": {
+      "paper_count": 5,
+      "journals": [
+        "JMIS",
+        "JAIS",
+        "MISQ"
+      ],
+      "year_range": [
+        2016,
+        2022
+      ],
+      "top_variables": [
+        [
+          "satisfaction",
+          3
+        ],
+        [
+          "performance",
+          3
+        ],
+        [
+          "user satisfaction",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ]
+      ],
+      "mediation_papers": 2,
+      "moderation_papers": 2,
+      "top_mediator_candidates": [
+        [
+          "user satisfaction",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "trust",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ]
+      ],
+      "core_variables": [
+        "intrinsic load",
+        "extraneous load",
+        "germane load",
+        "performance"
+      ],
+      "zh_description": "认知负荷理论 - 学习效果受工作记忆容量限制"
+    },
+    "Transaction Cost Theory": {
+      "paper_count": 5,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "MISQ"
+      ],
+      "year_range": [
+        2016,
+        2021
+      ],
+      "top_variables": [
+        [
+          "adoption",
+          2
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "trust",
+          1
+        ]
+      ],
+      "mediation_papers": 0,
+      "moderation_papers": 0,
+      "top_mediator_candidates": [],
+      "top_moderator_candidates": [],
+      "core_variables": [
+        "asset specificity",
+        "uncertainty",
+        "frequency",
+        "transaction costs",
+        "governance choice"
+      ],
+      "zh_description": "交易成本理论 - 经济交易的成本决定组织边界和治理"
+    },
+    "Agency Theory": {
+      "paper_count": 7,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS"
+      ],
+      "year_range": [
+        2016,
+        2021
+      ],
+      "top_variables": [
+        [
+          "adoption",
+          2
+        ],
+        [
+          "performance",
+          2
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ]
+      ],
+      "mediation_papers": 3,
+      "moderation_papers": 2,
+      "top_mediator_candidates": [
+        [
+          "performance",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "adoption",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ]
+      ],
+      "core_variables": [
+        "information asymmetry",
+        "adverse selection",
+        "moral hazard",
+        "incentive alignment",
+        "monitoring"
+      ],
+      "zh_description": "代理理论 - 委托人与代理人之间的利益冲突与协调"
+    },
+    "Flow Theory": {
+      "paper_count": 3,
+      "journals": [
+        "JMIS",
+        "ISR"
+      ],
+      "year_range": [
+        2016,
+        2019
+      ],
+      "top_variables": [
+        [
+          "engagement",
+          2
+        ],
+        [
+          "flow",
+          2
+        ],
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "flow experience",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "mediation_papers": 1,
+      "moderation_papers": 0,
+      "top_mediator_candidates": [
+        [
+          "engagement",
+          1
+        ],
+        [
+          "flow",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [],
+      "core_variables": [
+        "challenge-skill balance",
+        "clear goals",
+        "immediate feedback",
+        "flow",
+        "enjoyment"
+      ],
+      "zh_description": "心流理论 - 完全沉浸活动时的最佳体验状态"
+    },
+    "Uses and Gratifications": {
+      "paper_count": 4,
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS"
+      ],
+      "year_range": [
+        2016,
+        2022
+      ],
+      "top_variables": [
+        [
+          "usage",
+          1
+        ]
+      ],
+      "mediation_papers": 2,
+      "moderation_papers": 1,
+      "top_mediator_candidates": [
+        [
+          "usage",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [
+        [
+          "usage",
+          1
+        ]
+      ],
+      "core_variables": [
+        "gratifications sought",
+        "gratifications obtained",
+        "media use"
+      ],
+      "zh_description": "使用与满足理论 - 用户主动选择媒体以满足特定需求"
+    },
+    "Justice Theory": {
+      "paper_count": 3,
+      "journals": [
+        "JMIS",
+        "ISR"
+      ],
+      "year_range": [
+        2015,
+        2021
+      ],
+      "top_variables": [],
+      "mediation_papers": 0,
+      "moderation_papers": 0,
+      "top_mediator_candidates": [],
+      "top_moderator_candidates": [],
+      "core_variables": [
+        "distributive justice",
+        "procedural justice",
+        "interactional justice",
+        "satisfaction",
+        "commitment"
+      ],
+      "zh_description": "公平理论 - 人们对分配、程序和交互公平的感知影响态度行为"
+    },
+    "UTAUT/UTAUT2": {
+      "paper_count": 5,
+      "journals": [
+        "JMIS",
+        "JAIS"
+      ],
+      "year_range": [
+        2016,
+        2021
+      ],
+      "top_variables": [
+        [
+          "adoption",
+          3
+        ],
+        [
+          "trust",
+          2
+        ],
+        [
+          "effort expectancy",
+          2
+        ],
+        [
+          "social influence",
+          2
+        ],
+        [
+          "price value",
+          2
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "hedonic motivation",
+          1
+        ],
+        [
+          "habit",
+          1
+        ],
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "mediation_papers": 0,
+      "moderation_papers": 1,
+      "top_mediator_candidates": [],
+      "top_moderator_candidates": [
+        [
+          "effort expectancy",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "price value",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ]
+      ],
+      "core_variables": [
+        "performance expectancy",
+        "effort expectancy",
+        "social influence",
+        "facilitating conditions",
+        "behavioral intention",
+        "use behavior"
+      ],
+      "zh_description": "统一技术接受与使用理论 - 整合八种理论的综合模型"
+    },
+    "Task-Technology Fit (TTF)": {
+      "paper_count": 2,
+      "journals": [
+        "JMIS",
+        "JAIS"
+      ],
+      "year_range": [
+        2016,
+        2021
+      ],
+      "top_variables": [
+        [
+          "adoption",
+          2
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "perceived usefulness",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ]
+      ],
+      "mediation_papers": 1,
+      "moderation_papers": 0,
+      "top_mediator_candidates": [
+        [
+          "perceived usefulness",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "top_moderator_candidates": [],
+      "core_variables": [
+        "task characteristics",
+        "technology characteristics",
+        "task technology fit",
+        "performance impact"
+      ],
+      "zh_description": "任务技术匹配理论 - 强调技术功能必须匹配任务需求"
+    }
+  },
+  "variables": {
+    "innovation": {
+      "paper_count": 32,
+      "theories": [
+        "Technology Acceptance Model (TAM)",
+        "Diffusion of Innovation (DOI)",
+        "Cognitive Load Theory",
+        "UTAUT/UTAUT2",
+        "Signaling Theory",
+        "Social Cognitive Theory (SCT)",
+        "Resource-Based View (RBV)",
+        "Trust Theory",
+        "Agency Theory"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "complexity",
+          5
+        ],
+        [
+          "adoption",
+          4
+        ],
+        [
+          "performance",
+          4
+        ],
+        [
+          "usage",
+          3
+        ],
+        [
+          "knowledge sharing",
+          2
+        ],
+        [
+          "platform governance",
+          1
+        ],
+        [
+          "flow",
+          1
+        ],
+        [
+          "task characteristics",
+          1
+        ],
+        [
+          "network effects",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ]
+      ],
+      "zh_description": "创新 - 新技术、新方法或新理念的引入与应用"
+    },
+    "performance": {
+      "paper_count": 42,
+      "theories": [
+        "Social Exchange Theory",
+        "Cognitive Load Theory",
+        "Diffusion of Innovation (DOI)",
+        "Protection Motivation Theory (PMT)",
+        "UTAUT/UTAUT2",
+        "Signaling Theory",
+        "Social Cognitive Theory (SCT)",
+        "Technology Acceptance Model (TAM)",
+        "Resource-Based View (RBV)",
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Agency Theory",
+        "Institutional Theory"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          7
+        ],
+        [
+          "complexity",
+          6
+        ],
+        [
+          "innovation",
+          4
+        ],
+        [
+          "satisfaction",
+          3
+        ],
+        [
+          "adoption",
+          2
+        ],
+        [
+          "social influence",
+          2
+        ],
+        [
+          "user satisfaction",
+          1
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "trusting beliefs",
+          1
+        ]
+      ],
+      "zh_description": "绩效/表现 - 用户或组织使用信息系统后的实际工作成果或表现"
+    },
+    "confirmation": {
+      "paper_count": 11,
+      "theories": [
+        "Task-Technology Fit (TTF)",
+        "Technology Acceptance Model (TAM)",
+        "Diffusion of Innovation (DOI)",
+        "Expectation-Confirmation Model (ECM)",
+        "Trust Theory"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "usage",
+          2
+        ],
+        [
+          "service quality",
+          1
+        ],
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "perceived usefulness",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "zh_description": "确认/期望确认 - 实际体验与使用前预期的吻合程度"
+    },
+    "complexity": {
+      "paper_count": 27,
+      "theories": [
+        "Task-Technology Fit (TTF)",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2",
+        "Expectation-Confirmation Model (ECM)",
+        "Social Presence Theory",
+        "Trust Theory",
+        "Resource-Based View (RBV)",
+        "Agency Theory"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "performance",
+          6
+        ],
+        [
+          "innovation",
+          5
+        ],
+        [
+          "adoption",
+          3
+        ],
+        [
+          "flow",
+          2
+        ],
+        [
+          "trust",
+          2
+        ],
+        [
+          "knowledge sharing",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "task characteristics",
+          1
+        ],
+        [
+          "user satisfaction",
+          1
+        ]
+      ],
+      "zh_description": "复杂性 - 技术或任务的难易程度"
+    },
+    "trust": {
+      "paper_count": 33,
+      "theories": [
+        "Task-Technology Fit (TTF)",
+        "Social Exchange Theory",
+        "Diffusion of Innovation (DOI)",
+        "Expectation-Confirmation Model (ECM)",
+        "UTAUT/UTAUT2",
+        "Cognitive Load Theory",
+        "Social Presence Theory",
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Agency Theory",
+        "Transaction Cost Theory",
+        "Theory of Planned Behavior (TPB)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "performance",
+          7
+        ],
+        [
+          "satisfaction",
+          4
+        ],
+        [
+          "information quality",
+          3
+        ],
+        [
+          "perceived risk",
+          3
+        ],
+        [
+          "adoption",
+          3
+        ],
+        [
+          "social presence",
+          2
+        ],
+        [
+          "complexity",
+          2
+        ],
+        [
+          "social influence",
+          2
+        ],
+        [
+          "subjective norm",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ]
+      ],
+      "zh_description": "信任 - 用户对系统、平台或服务提供方的信赖程度"
+    },
+    "social presence": {
+      "paper_count": 7,
+      "theories": [
+        "Social Presence Theory",
+        "Trust Theory",
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          2
+        ],
+        [
+          "loyalty",
+          1
+        ],
+        [
+          "user satisfaction",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ]
+      ],
+      "zh_description": "社会临场感 - 在虚拟环境中感受到他人存在的程度"
+    },
+    "adoption": {
+      "paper_count": 21,
+      "theories": [
+        "Task-Technology Fit (TTF)",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2",
+        "Protection Motivation Theory (PMT)",
+        "Technology Acceptance Model (TAM)",
+        "Signaling Theory",
+        "Expectation-Confirmation Model (ECM)",
+        "Flow Theory",
+        "Resource-Based View (RBV)",
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Agency Theory",
+        "Transaction Cost Theory",
+        "Institutional Theory",
+        "Theory of Planned Behavior (TPB)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "innovation",
+          4
+        ],
+        [
+          "usage",
+          3
+        ],
+        [
+          "satisfaction",
+          3
+        ],
+        [
+          "trust",
+          3
+        ],
+        [
+          "complexity",
+          3
+        ],
+        [
+          "performance",
+          2
+        ],
+        [
+          "continuance",
+          2
+        ],
+        [
+          "effort expectancy",
+          2
+        ],
+        [
+          "social influence",
+          2
+        ],
+        [
+          "price value",
+          2
+        ]
+      ],
+      "zh_description": "采纳 - 用户决定开始使用某项技术或系统"
+    },
+    "productivity": {
+      "paper_count": 2,
+      "theories": [
+        "Resource-Based View (RBV)",
+        "Social Cognitive Theory (SCT)",
+        "Trust Theory"
+      ],
+      "journals": [
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "adoption",
+          1
+        ],
+        [
+          "computer self-efficacy",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "zh_description": "生产力 - 使用技术后的工作产出效率"
+    },
+    "compatibility": {
+      "paper_count": 2,
+      "theories": [
+        "Trust Theory",
+        "Institutional Theory",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2"
+      ],
+      "journals": [
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "digital transformation",
+          1
+        ],
+        [
+          "effort expectancy",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "hedonic motivation",
+          1
+        ],
+        [
+          "price value",
+          1
+        ],
+        [
+          "habit",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "zh_description": "兼容性 - 新技术与现有价值观、需求和经验的一致程度"
+    },
+    "digital transformation": {
+      "paper_count": 3,
+      "theories": [
+        "Institutional Theory",
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ]
+      ],
+      "zh_description": "数字化转型 - 组织利用数字技术根本性改变业务模式"
+    },
+    "service quality": {
+      "paper_count": 1,
+      "theories": [
+        "Expectation-Confirmation Model (ECM)"
+      ],
+      "journals": [
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ]
+      ],
+      "zh_description": "服务质量 - 服务提供方的支持和响应水平"
+    },
+    "continuance intention": {
+      "paper_count": 3,
+      "theories": [
+        "Flow Theory",
+        "Technology Acceptance Model (TAM)",
+        "Expectation-Confirmation Model (ECM)"
+      ],
+      "journals": [
+        "JMIS",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "continuance",
+          3
+        ],
+        [
+          "service quality",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "flow experience",
+          1
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "flow",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ]
+      ],
+      "zh_description": "持续使用意向 - 用户继续使用某系统的意愿"
+    },
+    "continuance": {
+      "paper_count": 4,
+      "theories": [
+        "Flow Theory",
+        "Institutional Theory",
+        "Technology Acceptance Model (TAM)",
+        "Expectation-Confirmation Model (ECM)"
+      ],
+      "journals": [
+        "JMIS",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "continuance intention",
+          3
+        ],
+        [
+          "adoption",
+          2
+        ],
+        [
+          "service quality",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "flow experience",
+          1
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "flow",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ]
+      ],
+      "zh_description": "持续使用 - 用户长期坚持使用某系统"
+    },
+    "flow": {
+      "paper_count": 7,
+      "theories": [
+        "Flow Theory",
+        "Resource-Based View (RBV)",
+        "Social Cognitive Theory (SCT)",
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "complexity",
+          2
+        ],
+        [
+          "engagement",
+          2
+        ],
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "flow experience",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "network effects",
+          1
+        ]
+      ],
+      "zh_description": "心流 - 用户完全沉浸于某活动的最佳体验状态"
+    },
+    "usage": {
+      "paper_count": 11,
+      "theories": [
+        "Diffusion of Innovation (DOI)",
+        "Expectation-Confirmation Model (ECM)",
+        "UTAUT/UTAUT2",
+        "Technology Acceptance Model (TAM)",
+        "Uses and Gratifications",
+        "Trust Theory",
+        "Resource-Based View (RBV)",
+        "DeLone & McLean IS Success"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "adoption",
+          3
+        ],
+        [
+          "innovation",
+          3
+        ],
+        [
+          "confirmation",
+          2
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "top management support",
+          1
+        ],
+        [
+          "effort expectancy",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "price value",
+          1
+        ],
+        [
+          "perceived usefulness",
+          1
+        ]
+      ],
+      "zh_description": "使用 - 用户实际使用信息系统的频率或程度"
+    },
+    "information quality": {
+      "paper_count": 8,
+      "theories": [
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Theory of Planned Behavior (TPB)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          3
+        ],
+        [
+          "system quality",
+          2
+        ],
+        [
+          "subjective norm",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "perceived risk",
+          1
+        ]
+      ],
+      "zh_description": "信息质量 - 系统输出信息的准确性、完整性、及时性"
+    },
+    "engagement": {
+      "paper_count": 8,
+      "theories": [
+        "Diffusion of Innovation (DOI)",
+        "Signaling Theory",
+        "Social Cognitive Theory (SCT)",
+        "Flow Theory",
+        "Institutional Theory"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "flow",
+          2
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "flow experience",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "zh_description": "参与/投入 - 用户在系统中的活跃程度和情感卷入"
+    },
+    "user satisfaction": {
+      "paper_count": 2,
+      "theories": [
+        "Social Presence Theory",
+        "Cognitive Load Theory",
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "satisfaction",
+          2
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "social presence",
+          1
+        ]
+      ],
+      "zh_description": "用户满意度 - 用户对信息系统使用体验的评价"
+    },
+    "satisfaction": {
+      "paper_count": 14,
+      "theories": [
+        "Task-Technology Fit (TTF)",
+        "Cognitive Load Theory",
+        "Diffusion of Innovation (DOI)",
+        "Technology Acceptance Model (TAM)",
+        "Expectation-Confirmation Model (ECM)",
+        "Signaling Theory",
+        "Social Cognitive Theory (SCT)",
+        "Social Presence Theory",
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Agency Theory",
+        "Transaction Cost Theory",
+        "Institutional Theory"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          4
+        ],
+        [
+          "performance",
+          3
+        ],
+        [
+          "adoption",
+          3
+        ],
+        [
+          "user satisfaction",
+          2
+        ],
+        [
+          "information quality",
+          1
+        ],
+        [
+          "relative advantage",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "perceived usefulness",
+          1
+        ],
+        [
+          "confirmation",
+          1
+        ]
+      ],
+      "zh_description": "满意度 - 用户对系统或服务的整体满意程度"
+    },
+    "perceived usefulness": {
+      "paper_count": 3,
+      "theories": [
+        "Task-Technology Fit (TTF)",
+        "Technology Acceptance Model (TAM)",
+        "Expectation-Confirmation Model (ECM)"
+      ],
+      "journals": [
+        "JAIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "confirmation",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "usage",
+          1
+        ]
+      ],
+      "zh_description": "感知有用性 - 用户认为使用某系统能提高工作绩效的程度"
+    },
+    "subjective norm": {
+      "paper_count": 2,
+      "theories": [
+        "Protection Motivation Theory (PMT)",
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Theory of Planned Behavior (TPB)"
+      ],
+      "journals": [
+        "JMIS",
+        "MISQ"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          1
+        ],
+        [
+          "information quality",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ]
+      ],
+      "zh_description": "主观规范 - 个人感知到的社会压力"
+    },
+    "platform governance": {
+      "paper_count": 1,
+      "theories": [
+        "Resource-Based View (RBV)"
+      ],
+      "journals": [
+        "ISR"
+      ],
+      "top_co_variables": [
+        [
+          "innovation",
+          1
+        ]
+      ],
+      "zh_description": "平台治理 - 平台对参与者行为的规则和管理"
+    },
+    "social influence": {
+      "paper_count": 4,
+      "theories": [
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          2
+        ],
+        [
+          "performance",
+          2
+        ],
+        [
+          "effort expectancy",
+          2
+        ],
+        [
+          "price value",
+          2
+        ],
+        [
+          "adoption",
+          2
+        ],
+        [
+          "information quality",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "hedonic motivation",
+          1
+        ]
+      ],
+      "zh_description": "社会影响 - 重要他人对个人使用某技术的影响程度"
+    },
+    "network effects": {
+      "paper_count": 3,
+      "theories": [
+        "Signaling Theory",
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR"
+      ],
+      "top_co_variables": [
+        [
+          "innovation",
+          1
+        ],
+        [
+          "flow",
+          1
+        ]
+      ],
+      "zh_description": "网络效应 - 用户越多，平台对每个用户的价值越大"
+    },
+    "knowledge sharing": {
+      "paper_count": 4,
+      "theories": [
+        "Social Exchange Theory",
+        "Technology Acceptance Model (TAM)",
+        "Diffusion of Innovation (DOI)",
+        "Social Cognitive Theory (SCT)",
+        "Institutional Theory",
+        "Theory of Planned Behavior (TPB)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR"
+      ],
+      "top_co_variables": [
+        [
+          "innovation",
+          2
+        ],
+        [
+          "complexity",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "zh_description": "知识共享 - 个人向他人传递和分享知识的行为"
+    },
+    "perceived privacy": {
+      "paper_count": 1,
+      "theories": [
+        "Social Exchange Theory"
+      ],
+      "journals": [
+        "ISR"
+      ],
+      "top_co_variables": [],
+      "zh_description": "感知隐私 - 用户对个人信息被保护程度的主观感受"
+    },
+    "relative advantage": {
+      "paper_count": 2,
+      "theories": [
+        "Trust Theory",
+        "Social Exchange Theory",
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "ISR",
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "perceived risk",
+          1
+        ]
+      ],
+      "zh_description": "相对优势 - 新技术相比现有方案的优越程度"
+    },
+    "perceived ease of use": {
+      "paper_count": 1,
+      "theories": [
+        "Technology Acceptance Model (TAM)"
+      ],
+      "journals": [
+        "ISR"
+      ],
+      "top_co_variables": [],
+      "zh_description": "感知易用性 - 用户认为使用某系统的容易程度"
+    },
+    "perceived risk": {
+      "paper_count": 4,
+      "theories": [
+        "Trust Theory",
+        "DeLone & McLean IS Success",
+        "Social Exchange Theory",
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "JMIS",
+        "ISR",
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          3
+        ],
+        [
+          "relative advantage",
+          1
+        ],
+        [
+          "system quality",
+          1
+        ],
+        [
+          "information quality",
+          1
+        ]
+      ],
+      "zh_description": "感知风险 - 用户对使用某技术可能带来负面后果的预期"
+    },
+    "top management support": {
+      "paper_count": 1,
+      "theories": [
+        "Resource-Based View (RBV)"
+      ],
+      "journals": [
+        "JMIS"
+      ],
+      "top_co_variables": [
+        [
+          "usage",
+          1
+        ]
+      ],
+      "zh_description": "高层管理支持 - 组织领导对某项目的重视和资源投入"
+    },
+    "flow experience": {
+      "paper_count": 1,
+      "theories": [
+        "Flow Theory"
+      ],
+      "journals": [
+        "JMIS"
+      ],
+      "top_co_variables": [
+        [
+          "continuance intention",
+          1
+        ],
+        [
+          "engagement",
+          1
+        ],
+        [
+          "continuance",
+          1
+        ],
+        [
+          "flow",
+          1
+        ]
+      ],
+      "zh_description": "心流体验 - 用户进入高度专注和愉悦的状态"
+    },
+    "trusting beliefs": {
+      "paper_count": 1,
+      "theories": [
+        "Trust Theory"
+      ],
+      "journals": [
+        "JMIS"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "perceived transparency",
+          1
+        ]
+      ],
+      "zh_description": "信任信念 - 对对方能力、善意、诚信的主观判断"
+    },
+    "perceived transparency": {
+      "paper_count": 1,
+      "theories": [
+        "Trust Theory"
+      ],
+      "journals": [
+        "JMIS"
+      ],
+      "top_co_variables": [
+        [
+          "trust",
+          1
+        ],
+        [
+          "trusting beliefs",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "zh_description": "感知透明度 - 用户认为系统运作过程公开可见的程度"
+    },
+    "task characteristics": {
+      "paper_count": 1,
+      "theories": [
+        "Diffusion of Innovation (DOI)"
+      ],
+      "journals": [
+        "JMIS"
+      ],
+      "top_co_variables": [
+        [
+          "complexity",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ]
+      ]
+    },
+    "loyalty": {
+      "paper_count": 1,
+      "theories": [
+        "Social Presence Theory"
+      ],
+      "journals": [
+        "JMIS"
+      ],
+      "top_co_variables": [
+        [
+          "social presence",
+          1
+        ]
+      ],
+      "zh_description": "忠诚度 - 用户持续选择和推荐某品牌或系统的倾向"
+    },
+    "effort expectancy": {
+      "paper_count": 2,
+      "theories": [
+        "Trust Theory",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2"
+      ],
+      "journals": [
+        "JMIS",
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "social influence",
+          2
+        ],
+        [
+          "price value",
+          2
+        ],
+        [
+          "adoption",
+          2
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "hedonic motivation",
+          1
+        ],
+        [
+          "habit",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "compatibility",
+          1
+        ]
+      ],
+      "zh_description": "努力期望 - 使用某系统所需付出努力的预期"
+    },
+    "price value": {
+      "paper_count": 2,
+      "theories": [
+        "Trust Theory",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2"
+      ],
+      "journals": [
+        "JMIS",
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "effort expectancy",
+          2
+        ],
+        [
+          "social influence",
+          2
+        ],
+        [
+          "adoption",
+          2
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "innovation",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "hedonic motivation",
+          1
+        ],
+        [
+          "habit",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "compatibility",
+          1
+        ]
+      ],
+      "zh_description": "价格价值 - 用户对付出成本与获得收益的权衡"
+    },
+    "computer self-efficacy": {
+      "paper_count": 2,
+      "theories": [
+        "Trust Theory",
+        "Social Cognitive Theory (SCT)"
+      ],
+      "journals": [
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "performance",
+          1
+        ],
+        [
+          "productivity",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "perceived enjoyment",
+          1
+        ]
+      ],
+      "zh_description": "计算机自我效能感 - 对自己使用计算机能力的信心"
+    },
+    "system quality": {
+      "paper_count": 3,
+      "theories": [
+        "Trust Theory",
+        "DeLone & McLean IS Success"
+      ],
+      "journals": [
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "adoption",
+          2
+        ],
+        [
+          "information quality",
+          2
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "usage",
+          1
+        ],
+        [
+          "perceived risk",
+          1
+        ]
+      ],
+      "zh_description": "系统质量 - 系统本身的可靠性、响应速度、易用性"
+    },
+    "facilitating conditions": {
+      "paper_count": 2,
+      "theories": [
+        "Trust Theory",
+        "Social Cognitive Theory (SCT)",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2"
+      ],
+      "journals": [
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "effort expectancy",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "hedonic motivation",
+          1
+        ],
+        [
+          "price value",
+          1
+        ],
+        [
+          "habit",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "performance",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ]
+      ],
+      "zh_description": "便利条件 - 支持使用某技术的外部环境和资源"
+    },
+    "hedonic motivation": {
+      "paper_count": 1,
+      "theories": [
+        "Trust Theory",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2"
+      ],
+      "journals": [
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "effort expectancy",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "price value",
+          1
+        ],
+        [
+          "habit",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "zh_description": "享乐动机 - 追求乐趣和愉悦的内在驱动力"
+    },
+    "habit": {
+      "paper_count": 1,
+      "theories": [
+        "Trust Theory",
+        "Diffusion of Innovation (DOI)",
+        "UTAUT/UTAUT2"
+      ],
+      "journals": [
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "effort expectancy",
+          1
+        ],
+        [
+          "social influence",
+          1
+        ],
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "hedonic motivation",
+          1
+        ],
+        [
+          "price value",
+          1
+        ],
+        [
+          "trust",
+          1
+        ],
+        [
+          "compatibility",
+          1
+        ],
+        [
+          "adoption",
+          1
+        ],
+        [
+          "performance",
+          1
+        ]
+      ],
+      "zh_description": "习惯 - 通过重复形成的自动化行为模式"
+    },
+    "perceived enjoyment": {
+      "paper_count": 1,
+      "theories": [
+        "Social Cognitive Theory (SCT)"
+      ],
+      "journals": [
+        "JAIS"
+      ],
+      "top_co_variables": [
+        [
+          "facilitating conditions",
+          1
+        ],
+        [
+          "satisfaction",
+          1
+        ],
+        [
+          "computer self-efficacy",
+          1
+        ]
+      ],
+      "zh_description": "感知愉悦 - 使用系统过程中感受到的乐趣"
+    }
+  }
+};
+const T=D.theories,V=D.variables;
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+document.getElementById('st').textContent=Object.keys(T).length;
+document.getElementById('sv').textContent=Object.keys(V).length;
+
+function rvl(f){
+  const el=document.getElementById('vl');
+  const items=Object.entries(V).sort((a,b)=>b[1].paper_count-a[1].paper_count);
+  el.innerHTML=items.filter(([n,d])=>{
+    if(!f)return true;
+    const zh=(d.zh_description||'').toLowerCase();
+    return n.toLowerCase().includes(f)||zh.includes(f);
+  }).map(([n,d])=>{
+    const zh=d.zh_description?'<div class="zh">'+esc(d.zh_description.split(' - ')[0])+'</div>':'';
+    return '<div class="vi" data-v="'+esc(n)+'" onclick="selV(\''+esc(n).replace(/\'/g,"\\'")+'\')"><div><span>'+esc(cap(n))+'</span>'+zh+'</div><span class="c">'+d.paper_count+'</span></div>';
+  }).join('');
+}
+rvl();
+document.getElementById('sb').addEventListener('input',e=>rvl(e.target.value.toLowerCase()));
+
+function selV(name){
+  document.querySelectorAll('.vi').forEach(el=>el.classList.toggle('on',el.dataset.v===name));
+  const vd=V[name];if(!vd)return;
+  const ths=vd.theories||[],meds=[],mods=[];
+  ths.forEach(t=>{const td=T[t];if(td){if(td.mediation_papers)meds.push(t);if(td.moderation_papers)mods.push(t);}});
+  let h='<div class="det"><h3 style="color:#34d399">📊 '+esc(cap(name))+'</h3>';
+  if(vd.zh_description)h+='<p style="color:#94a3b8;font-size:.85rem;margin-bottom:8px;font-style:italic">'+esc(vd.zh_description)+'</p>';
+  h+='<p style="color:#64748b;margin-bottom:10px">论文数: <b>'+vd.paper_count+'</b></p>';
+  h+='<div class="sec"><div class="st">🔗 相关理论（点击跳转）</div>';
+  ths.forEach(t=>{const td=T[t];const zh=td&&td.zh_description?'<div class="zh">'+esc(td.zh_description)+'</div>':'';
+    h+='<div class="tc" onclick="selT(\''+esc(t).replace(/\'/g,"\\'")+'\')"><h4>'+esc(t)+'</h4><div class="m">'+(td?td.paper_count:0)+' 篇论文</div>'+zh+'</div>';});
+  h+='</div>';
+  h+='<div class="sec"><div class="st">🔄 常见中介作用</div>';
+  if(meds.length)meds.forEach(t=>{const td=T[t];h+='<div class="mi md"><span class="bdg md">中介</span> '+esc(t)+'<div style="font-size:.76rem;color:#64748b;margin-top:2px">'+(td?td.mediation_papers:0)+' 篇涉及中介效应</div></div>';});
+  else h+='<p style="color:#475569;font-size:.82rem">暂无中介角色记录</p>';
+  h+='</div><div class="sec"><div class="st">⚡ 常见调节作用</div>';
+  if(mods.length)mods.forEach(t=>{const td=T[t];h+='<div class="mi mo"><span class="bdg mo">调节</span> '+esc(t)+'<div style="font-size:.76rem;color:#64748b;margin-top:2px">'+(td?td.moderation_papers:0)+' 篇涉及调节效应</div></div>';});
+  else h+='<p style="color:#475569;font-size:.82rem">暂无调节角色记录</p>';
+  h+='</div></div>';
+  document.getElementById('det').innerHTML=h;
+  if(window.hlNode)hlNode(name);
+}
+
+function selT(name){
+  document.querySelectorAll('.vi').forEach(el=>el.classList.remove('on'));
+  const td=T[name];if(!td)return;
+  let h='<div class="det"><h3 style="color:#60a5fa">📚 '+esc(name)+'</h3>';
+  if(td.zh_description)h+='<p style="color:#94a3b8;font-size:.85rem;margin-bottom:8px;font-style:italic">'+esc(td.zh_description)+'</p>';
+  h+='<p style="color:#64748b;margin-bottom:4px">论文: <b>'+td.paper_count+'</b></p>';
+  h+='<p style="color:#64748b;margin-bottom:10px">期刊: '+(td.journals||[]).join(', ')+'</p>';
+  h+='<div class="sec"><div class="st">🎯 核心变量（理论定义）</div><div class="tags">';
+  (td.core_variables||[]).forEach(v=>{h+='<span class="bdg th" onclick="selV(\''+esc(v).replace(/\'/g,"\\'")+'\')">'+esc(v)+'</span>';});
+  h+='</div></div>';
+  h+='<div class="sec"><div class="st">📊 研究中高频出现变量</div>';
+  (td.top_variables||[]).slice(0,8).forEach(([v,c])=>{
+    const vd=V[v];const zh=vd&&vd.zh_description?vd.zh_description.split(' - ')[0]:'';
+    h+='<div class="vi" onclick="selV(\''+esc(v).replace(/\'/g,"\\'")+'\')"><div><span>'+esc(cap(v))+'</span>'+(zh?'<div class="zh">'+esc(zh)+'</div>':'')+'</div><span class="c">'+c+'</span></div>';});
+  h+='</div>';
+  h+='<div class="sec"><div class="mi md"><span class="bdg md">中介</span> 中介效应论文: '+(td.mediation_papers||0)+' 篇</div>';
+  h+='<div class="mi mo"><span class="bdg mo">调节</span> 调节效应论文: '+(td.moderation_papers||0)+' 篇</div></div>';
+  h+='</div>';
+  document.getElementById('det').innerHTML=h;
+  if(window.hlNode)hlNode(name);
+}
+
+// Simple force network
+(function(){
+  const c=document.getElementById('net'),W=c.clientWidth,H=c.clientHeight;
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 '+W+' '+H);c.appendChild(svg);
+  const nodes=[],nm={};
+  Object.entries(T).forEach(([n,d])=>{const nd={id:n,type:'t',r:Math.sqrt(d.paper_count)*4+8,p:d.paper_count,x:W/2+(Math.random()-.5)*200,y:H/2+(Math.random()-.5)*200,vx:0,vy:0};nodes.push(nd);nm[n]=nd;});
+  Object.entries(V).filter(([,d])=>d.paper_count>=3).forEach(([n,d])=>{const nd={id:n,type:'v',r:Math.sqrt(d.paper_count)*3+5,p:d.paper_count,x:W/2+(Math.random()-.5)*300,y:H/2+(Math.random()-.5)*300,vx:0,vy:0};nodes.push(nd);nm[n]=nd;});
+  const links=[];
+  Object.entries(T).forEach(([tn,td])=>{(td.top_variables||[]).forEach(([vn,c])=>{if(c>=2&&nm[vn])links.push({s:nm[tn],t:nm[vn],w:c});});});
+  const gL=document.createElementNS(ns,'g'),gN=document.createElementNS(ns,'g');svg.appendChild(gL);svg.appendChild(gN);
+  links.forEach(l=>{const line=document.createElementNS(ns,'line');line.setAttribute('class','nl');line.setAttribute('stroke-width',Math.sqrt(l.w));l.el=line;gL.appendChild(line);});
+  const tip=document.getElementById('tip');
+  nodes.forEach(n=>{
+    const g=document.createElementNS(ns,'g');g.setAttribute('class','nn');
+    const ci=document.createElementNS(ns,'circle');ci.setAttribute('r',n.r);ci.setAttribute('fill',n.type==='t'?'#6366f1':'#10b981');ci.setAttribute('stroke',n.type==='t'?'#818cf8':'#34d399');ci.setAttribute('stroke-width',2);g.appendChild(ci);
+    const tx=document.createElementNS(ns,'text');tx.textContent=n.type==='t'?n.id.split('(')[0].trim():cap(n.id);tx.setAttribute('font-size',n.type==='t'?'9':'8');tx.setAttribute('fill','#cbd5e1');tx.setAttribute('text-anchor','middle');tx.setAttribute('dy',n.r+12);g.appendChild(tx);
+    n.el=g;n.circ=ci;
+    g.addEventListener('click',()=>{if(n.type==='v')selV(n.id);else selT(n.id);});
+    g.addEventListener('mouseenter',e=>{
+      const vd=V[n.id];const zh=vd&&vd.zh_description?vd.zh_description.split(' - ')[0]:'';
+      tip.innerHTML='<b>'+esc(n.id)+'</b>'+(zh?'<br><span style="color:#94a3b8;font-size:.78rem">'+esc(zh)+'</span>':'')+'<br>'+(n.type==='t'?'理论':'变量')+' ｜ '+n.p+' 篇';
+      tip.style.opacity=1;tip.style.left=(e.clientX+12)+'px';tip.style.top=(e.clientY-10)+'px';
+    });
+    g.addEventListener('mousemove',e=>{tip.style.left=(e.clientX+12)+'px';tip.style.top=(e.clientY-10)+'px';});
+    g.addEventListener('mouseleave',()=>{tip.style.opacity=0;});
+    gN.appendChild(g);
+  });
+  function sim(){
+    for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){let dx=nodes[j].x-nodes[i].x,dy=nodes[j].y-nodes[i].y,d2=dx*dx+dy*dy||1,f=600/d2,fx=dx*f,fy=dy*f;nodes[i].vx-=fx;nodes[i].vy-=fy;nodes[j].vx+=fx;nodes[j].vy+=fy;}
+    links.forEach(l=>{let dx=l.t.x-l.s.x,dy=l.t.y-l.s.y,d=Math.sqrt(dx*dx+dy*dy)||1,f=(d-110)*.004,fx=dx/d*f,fy=dy/d*f;l.s.vx+=fx;l.s.vy+=fy;l.t.vx-=fx;l.t.vy-=fy;});
+    nodes.forEach(n=>{n.vx+=(W/2-n.x)*.001;n.vy+=(H/2-n.y)*.001;n.vx*=.85;n.vy*=.85;n.x+=n.vx;n.y+=n.vy;n.x=Math.max(n.r,Math.min(W-n.r,n.x));n.y=Math.max(n.r,Math.min(H-n.r,n.y));});
+    nodes.forEach(n=>{n.el.setAttribute('transform','translate('+n.x+','+n.y+')');});
+    links.forEach(l=>{l.el.setAttribute('x1',l.s.x);l.el.setAttribute('y1',l.s.y);l.el.setAttribute('x2',l.t.x);l.el.setAttribute('y2',l.t.y);});
+  }
+  let fr=0;(function run(){sim();fr++;if(fr<250)requestAnimationFrame(run);})();
+  let dn=null,ox=0,oy=0;
+  svg.addEventListener('mousedown',e=>{const r=svg.getBoundingClientRect(),sx=W/r.width,sy=H/r.height,mx=(e.clientX-r.left)*sx,my=(e.clientY-r.top)*sy;for(const n of nodes)if(Math.hypot(n.x-mx,n.y-my)<n.r+4){dn=n;ox=n.x-mx;oy=n.y-my;fr=200;(function r2(){sim();if(dn)requestAnimationFrame(r2);})();break;}});
+  svg.addEventListener('mousemove',e=>{if(!dn)return;const r=svg.getBoundingClientRect(),sx=W/r.width,sy=H/r.height;dn.x=(e.clientX-r.left)*sx+ox;dn.y=(e.clientY-r.top)*sy+oy;});
+  svg.addEventListener('mouseup',()=>{dn=null;});
+  window.hlNode=function(id){nodes.forEach(n=>n.el.classList.toggle('hl',n.id===id));};
+})();
+</script>
+</body>
+</html>

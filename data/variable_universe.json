@@ -1,0 +1,1357 @@
+{
+  "metadata": {
+    "name": "Variable Universe",
+    "version": "1.0",
+    "total_variables": 27
+  },
+  "variables": {
+    "Trust": {
+      "name_en": "Trust",
+      "name_zh": "信任",
+      "definition": "Psychological state of accepting vulnerability based on positive expectations (Rousseau et al., 1998)",
+      "definition_zh": "基于对他人意图的积极预期而接受脆弱性的心理状态",
+      "dimensions": [
+        "Ability",
+        "Benevolence",
+        "Integrity"
+      ],
+      "scales": [
+        {
+          "name": "McKnight et al. (2002)",
+          "items": 16,
+          "source": "ISR"
+        },
+        {
+          "name": "Gefen (2000)",
+          "items": 5,
+          "source": "Omega"
+        }
+      ],
+      "antecedents": [
+        "Website Quality",
+        "SLC",
+        "Past Experience",
+        "Disposition to Trust",
+        "Information Quality",
+        "Social Presence"
+      ],
+      "consequences": [
+        "Purchase Intention",
+        "Adoption",
+        "Loyalty",
+        "Satisfaction",
+        "Reduced Risk",
+        "Info Disclosure"
+      ],
+      "mediators": [
+        "Perceived Risk",
+        "Attitude",
+        "Satisfaction"
+      ],
+      "moderators": [
+        "Risk Propensity",
+        "Culture",
+        "Product Type",
+        "Experience"
+      ],
+      "key_refs": [
+        "McKnight et al. 2002 ISR",
+        "Gefen 2000 Omega",
+        "Jarvenpaa et al. 2000",
+        "Mayer et al. 1995 AMR"
+      ],
+      "trend": "rising"
+    },
+    "Satisfaction": {
+      "name_en": "Satisfaction",
+      "name_zh": "满意度",
+      "definition": "Summary psychological state from disconfirmed expectations (Oliver, 1980)",
+      "definition_zh": "期望被否定后的概括性心理状态",
+      "dimensions": [
+        "Overall",
+        "Transaction-Specific",
+        "Cumulative"
+      ],
+      "scales": [
+        {
+          "name": "Bhattacherjee (2001)",
+          "items": 3,
+          "source": "MISQ"
+        },
+        {
+          "name": "DeLone & McLean (2003)",
+          "items": 4,
+          "source": "ISR"
+        }
+      ],
+      "antecedents": [
+        "Confirmation",
+        "PU",
+        "Info Quality",
+        "System Quality",
+        "Service Quality",
+        "Trust",
+        "Value"
+      ],
+      "consequences": [
+        "Continuance",
+        "Loyalty",
+        "WOM",
+        "Repurchase",
+        "Net Benefits"
+      ],
+      "mediators": [
+        "Trust",
+        "Perceived Value"
+      ],
+      "moderators": [
+        "Gender",
+        "Experience",
+        "Switching Costs"
+      ],
+      "key_refs": [
+        "Bhattacherjee 2001 MISQ",
+        "Oliver 1980 JMR",
+        "DeLone & McLean 2003 ISR"
+      ],
+      "trend": "stable"
+    },
+    "Engagement": {
+      "name_en": "Engagement",
+      "name_zh": "用户参与",
+      "definition": "Quality of user experience with challenge, affect, attention, interactivity (OBrien & Toms, 2008)",
+      "definition_zh": "以挑战、情感、注意力、交互性为特征的用户体验质量",
+      "dimensions": [
+        "Cognitive",
+        "Emotional",
+        "Behavioral",
+        "Social"
+      ],
+      "scales": [
+        {
+          "name": "OBrien & Toms (2008)",
+          "items": 31,
+          "source": "HCI"
+        },
+        {
+          "name": "Vivek et al. (2012)",
+          "items": 10,
+          "source": "JM"
+        }
+      ],
+      "antecedents": [
+        "Enjoyment",
+        "Flow",
+        "Interactivity",
+        "Content Quality",
+        "Gamification",
+        "Personalization"
+      ],
+      "consequences": [
+        "Loyalty",
+        "Continuance",
+        "Co-creation",
+        "WOM",
+        "Purchase Intention"
+      ],
+      "mediators": [
+        "Flow",
+        "Brand Attachment"
+      ],
+      "moderators": [
+        "Platform Type",
+        "Motivation",
+        "Culture"
+      ],
+      "key_refs": [
+        "OBrien & Toms 2008 JASIST",
+        "Brodie et al. 2013 JBR",
+        "Vivek et al. 2012 JM"
+      ],
+      "trend": "rising_fast"
+    },
+    "Adoption": {
+      "name_en": "Adoption",
+      "name_zh": "技术采纳",
+      "definition": "Decision to make full use of innovation as best course of action (Rogers, 2003)",
+      "definition_zh": "决定充分利用某项创新作为最佳行动方案",
+      "dimensions": [
+        "Initial",
+        "Post-Adoption",
+        "Continued",
+        "Forced"
+      ],
+      "scales": [
+        {
+          "name": "Davis (1989) TAM",
+          "items": 2,
+          "source": "MISQ"
+        },
+        {
+          "name": "Venkatesh et al. (2003) UTAUT",
+          "items": 8,
+          "source": "MISQ"
+        }
+      ],
+      "antecedents": [
+        "PU",
+        "PEOU",
+        "Social Influence",
+        "FC",
+        "Trust",
+        "Relative Advantage",
+        "Compatibility",
+        "Risk",
+        "Image",
+        "Trialability"
+      ],
+      "consequences": [
+        "Actual Use",
+        "Performance",
+        "Satisfaction",
+        "Continuance"
+      ],
+      "mediators": [
+        "Attitude",
+        "Behavioral Intention"
+      ],
+      "moderators": [
+        "Gender",
+        "Age",
+        "Experience",
+        "Voluntariness"
+      ],
+      "key_refs": [
+        "Davis 1989 MISQ",
+        "Venkatesh et al. 2003 MISQ",
+        "Rogers 2003 Book",
+        "Moore & Benbasat 1991 ISR"
+      ],
+      "trend": "stable"
+    },
+    "Resistance": {
+      "name_en": "Resistance",
+      "name_zh": "技术抵制",
+      "definition": "Opposition behavior toward IS implementation (Lapointe & Rivard, 2005)",
+      "definition_zh": "对信息系统实施的反对行为",
+      "dimensions": [
+        "Passive",
+        "Active",
+        "Aggressive",
+        "Avoidance"
+      ],
+      "scales": [
+        {
+          "name": "Lapointe & Rivard (2005)",
+          "items": 0,
+          "source": "MISQ"
+        },
+        {
+          "name": "Kim & Kankanhalli (2009)",
+          "items": 6,
+          "source": "MISQ"
+        }
+      ],
+      "antecedents": [
+        "Switching Costs",
+        "Status Quo Bias",
+        "Perceived Threat",
+        "Loss of Autonomy",
+        "Job Insecurity",
+        "Change Fatigue"
+      ],
+      "consequences": [
+        "Non-Compliance",
+        "Workarounds",
+        "System Failure",
+        "Reduced Performance"
+      ],
+      "mediators": [
+        "Perceived Threat",
+        "Cognitive Dissonance"
+      ],
+      "moderators": [
+        "User Participation",
+        "Mgmt Support",
+        "IS Maturity"
+      ],
+      "key_refs": [
+        "Lapointe & Rivard 2005 MISQ",
+        "Kim & Kankanhalli 2009 MISQ",
+        "Markus 1983 CACM"
+      ],
+      "trend": "rising"
+    },
+    "Overload": {
+      "name_en": "Information Overload",
+      "name_zh": "信息过载",
+      "definition": "When info exceeds processing capacity, degrading decisions (Eppler & Mengis, 2004)",
+      "definition_zh": "信息量超出处理能力，导致决策质量下降",
+      "dimensions": [
+        "Info Overload",
+        "Comm Overload",
+        "Feature Overload",
+        "Social Overload"
+      ],
+      "scales": [
+        {
+          "name": "Karr-Wisniewski & Lu (2010)",
+          "items": 18,
+          "source": "ISM"
+        },
+        {
+          "name": "Lee et al. (2016)",
+          "items": 4,
+          "source": "ISR"
+        }
+      ],
+      "antecedents": [
+        "Info Quantity",
+        "Info Velocity",
+        "Network Size",
+        "Notifications",
+        "Platform Features"
+      ],
+      "consequences": [
+        "Satisfaction Decline",
+        "Fatigue",
+        "Discontinuance",
+        "Stress",
+        "Reduced Performance"
+      ],
+      "mediators": [
+        "Cognitive Load",
+        "Technostress",
+        "SNS Fatigue"
+      ],
+      "moderators": [
+        "Expertise",
+        "Need for Cognition",
+        "Coping Strategies"
+      ],
+      "key_refs": [
+        "Eppler & Mengis 2004 DSJ",
+        "Karr-Wisniewski & Lu 2010 ISM",
+        "Lee et al. 2016 ISR"
+      ],
+      "trend": "rising_fast"
+    },
+    "Perceived Usefulness": {
+      "name_en": "Perceived Usefulness",
+      "name_zh": "感知有用性",
+      "definition": "Degree to which using a system enhances job performance (Davis, 1989)",
+      "definition_zh": "使用某系统能提高工作绩效的程度",
+      "dimensions": [
+        "Unidimensional"
+      ],
+      "scales": [
+        {
+          "name": "Davis (1989)",
+          "items": 6,
+          "source": "MISQ"
+        },
+        {
+          "name": "Venkatesh & Davis (2000)",
+          "items": 4,
+          "source": "MS"
+        }
+      ],
+      "antecedents": [
+        "Image",
+        "Result Demonstrability",
+        "Output Quality",
+        "Voluntariness",
+        "Social Influence"
+      ],
+      "consequences": [
+        "Attitude",
+        "Behavioral Intention",
+        "Actual Use",
+        "Satisfaction"
+      ],
+      "mediators": [
+        "Attitude"
+      ],
+      "moderators": [
+        "Experience",
+        "Voluntariness",
+        "Gender"
+      ],
+      "key_refs": [
+        "Davis 1989 MISQ",
+        "Venkatesh & Davis 2000 MS"
+      ],
+      "trend": "stable"
+    },
+    "Perceived Ease of Use": {
+      "name_en": "Perceived Ease of Use",
+      "name_zh": "感知易用性",
+      "definition": "Degree to which using a system is free of effort (Davis, 1989)",
+      "definition_zh": "使用某系统所需付出努力的程度",
+      "dimensions": [
+        "Unidimensional"
+      ],
+      "scales": [
+        {
+          "name": "Davis (1989)",
+          "items": 6,
+          "source": "MISQ"
+        }
+      ],
+      "antecedents": [
+        "Computer Self-Efficacy",
+        "External Control",
+        "Computer Anxiety",
+        "Usability"
+      ],
+      "consequences": [
+        "PU",
+        "Attitude",
+        "BI",
+        "Actual Use",
+        "Enjoyment"
+      ],
+      "mediators": [
+        "PU",
+        "Attitude"
+      ],
+      "moderators": [
+        "Gender",
+        "Age",
+        "Experience"
+      ],
+      "key_refs": [
+        "Davis 1989 MISQ",
+        "Venkatesh et al. 2003 MISQ"
+      ],
+      "trend": "stable"
+    },
+    "Flow": {
+      "name_en": "Flow",
+      "name_zh": "心流",
+      "definition": "Holistic sensation of total immersion in an activity (Csikszentmihalyi, 1990)",
+      "definition_zh": "完全沉浸于某活动的整体感受",
+      "dimensions": [
+        "Challenge-Skill Balance",
+        "Clear Goals",
+        "Immediate Feedback",
+        "Concentration",
+        "Control",
+        "Telepresence"
+      ],
+      "scales": [
+        {
+          "name": "Webster et al. (1993)",
+          "items": 12,
+          "source": "HCI"
+        },
+        {
+          "name": "Koufaris (2002)",
+          "items": 6,
+          "source": "ISR"
+        }
+      ],
+      "antecedents": [
+        "Challenge-Skill Balance",
+        "Clear Goals",
+        "Feedback",
+        "Interactivity",
+        "Telepresence"
+      ],
+      "consequences": [
+        "Enjoyment",
+        "Exploration",
+        "Engagement",
+        "Impulse Buying",
+        "Continuance"
+      ],
+      "mediators": [],
+      "moderators": [
+        "Task Type",
+        "User Skill",
+        "Technology Type"
+      ],
+      "key_refs": [
+        "Csikszentmihalyi 1990 Book",
+        "Koufaris 2002 ISR",
+        "Guo & Poole 2009 ISJ"
+      ],
+      "trend": "stable"
+    },
+    "Social Presence": {
+      "name_en": "Social Presence",
+      "name_zh": "社会临场感",
+      "definition": "Degree of salience of the other person in the interaction (Short et al., 1976)",
+      "definition_zh": "交互中对他人存在感的显著程度",
+      "dimensions": [
+        "Awareness",
+        "Social Attraction",
+        "Social Presence"
+      ],
+      "scales": [
+        {
+          "name": "Kumar & Benbasat (2006)",
+          "items": 5,
+          "source": "MISQ"
+        },
+        {
+          "name": "Gefen & Straub (2004)",
+          "items": 3,
+          "source": "DSN"
+        }
+      ],
+      "antecedents": [
+        "Media Richness",
+        "Interactivity",
+        "Human Touch",
+        "Social Features"
+      ],
+      "consequences": [
+        "Trust",
+        "Enjoyment",
+        "Satisfaction",
+        "Purchase Intention",
+        "Social Commerce"
+      ],
+      "mediators": [
+        "Trust"
+      ],
+      "moderators": [
+        "Task Type",
+        "Culture",
+        "Product Type"
+      ],
+      "key_refs": [
+        "Short et al. 1976 Book",
+        "Gefen & Straub 2004 DSN",
+        "Hassanein & Head 2007 IJEC"
+      ],
+      "trend": "rising"
+    },
+    "Technostress": {
+      "name_en": "Technostress",
+      "name_zh": "技术压力",
+      "definition": "Stress experienced by end users of ICTs (Tarafdar et al., 2007)",
+      "definition_zh": "终端用户使用信息通信技术时感受到的压力",
+      "dimensions": [
+        "Techno-overload",
+        "Techno-invasion",
+        "Techno-complexity",
+        "Techno-insecurity",
+        "Techno-uncertainty"
+      ],
+      "scales": [
+        {
+          "name": "Tarafdar et al. (2007)",
+          "items": 23,
+          "source": "DS"
+        },
+        {
+          "name": "Ragu-Nathan et al. (2008)",
+          "items": 10,
+          "source": "ISR"
+        }
+      ],
+      "antecedents": [
+        "ICT Use Intensity",
+        "Intrusiveness",
+        "Complexity",
+        "Unreliability",
+        "Insecurity"
+      ],
+      "consequences": [
+        "Reduced Productivity",
+        "Job Dissatisfaction",
+        "Turnover Intention",
+        "Burnout",
+        "Resistance"
+      ],
+      "mediators": [],
+      "moderators": [
+        "IT Self-Efficacy",
+        "Involvement",
+        "Organization Support"
+      ],
+      "key_refs": [
+        "Tarafdar et al. 2007 DS",
+        "Ragu-Nathan et al. 2008 ISR",
+        "Ayyagari et al. 2011 DS"
+      ],
+      "trend": "rising_fast"
+    },
+    "Perceived Risk": {
+      "name_en": "Perceived Risk",
+      "name_zh": "感知风险",
+      "definition": "Subjective expectation of a loss (Bauer, 1960; Featherman & Pavlou, 2003)",
+      "definition_zh": "对损失的主观预期",
+      "dimensions": [
+        "Financial",
+        "Performance",
+        "Privacy",
+        "Security",
+        "Time",
+        "Psychological"
+      ],
+      "scales": [
+        {
+          "name": "Featherman & Pavlou (2003)",
+          "items": 25,
+          "source": "IJECS"
+        },
+        {
+          "name": "Pavlou (2003)",
+          "items": 5,
+          "source": "IJEC"
+        }
+      ],
+      "antecedents": [
+        "Uncertainty",
+        "Transaction Size",
+        "Vendor Reputation",
+        "Privacy Concerns"
+      ],
+      "consequences": [
+        "Adoption (neg)",
+        "Trust (neg)",
+        "Purchase Intention (neg)",
+        "Willingness to Transact (neg)"
+      ],
+      "mediators": [
+        "Attitude"
+      ],
+      "moderators": [
+        "Gender",
+        "Prior Experience",
+        "Product Category"
+      ],
+      "key_refs": [
+        "Featherman & Pavlou 2003 IJECS",
+        "Pavlou 2003 IJEC",
+        "Kim et al. 2008"
+      ],
+      "trend": "stable"
+    },
+    "Self-Efficacy": {
+      "name_en": "Self-Efficacy",
+      "name_zh": "自我效能",
+      "definition": "Belief in ones capability to organize and execute courses of action (Bandura, 1977)",
+      "definition_zh": "对自己组织和执行行动能力的信念",
+      "dimensions": [
+        "General",
+        "Computer",
+        "Internet",
+        "Security",
+        "Mobile"
+      ],
+      "scales": [
+        {
+          "name": "Compeau & Higgins (1995)",
+          "items": 10,
+          "source": "MS"
+        },
+        {
+          "name": "Bandura (2006)",
+          "items": "varies",
+          "source": "Book"
+        }
+      ],
+      "antecedents": [
+        "Past Experience",
+        "Verbal Persuasion",
+        "Vicarious Experience",
+        "Emotional State"
+      ],
+      "consequences": [
+        "Adoption",
+        "Performance",
+        "Usage",
+        "Perceived Ease of Use",
+        "Protection Behavior"
+      ],
+      "mediators": [],
+      "moderators": [
+        "Task Complexity",
+        "Technology Type"
+      ],
+      "key_refs": [
+        "Bandura 1977 PR",
+        "Compeau & Higgins 1995 MS",
+        "Marakas et al. 1998 DS"
+      ],
+      "trend": "stable"
+    },
+    "Privacy Concern": {
+      "name_en": "Privacy Concern",
+      "name_zh": "隐私关注",
+      "definition": "Concern about organizational information privacy practices (Smith et al., 1996)",
+      "definition_zh": "对组织信息隐私实践的担忧",
+      "dimensions": [
+        "Collection",
+        "Unauthorized Access",
+        "Errors",
+        "Secondary Use",
+        "Improper Access"
+      ],
+      "scales": [
+        {
+          "name": "CFIP (Smith et al., 1996)",
+          "items": 15,
+          "source": "ISR"
+        },
+        {
+          "name": "IUIPC (Malhotra et al., 2004)",
+          "items": 10,
+          "source": "ISR"
+        }
+      ],
+      "antecedents": [
+        "Past Experience",
+        "Privacy Awareness",
+        "Trust",
+        "Personality",
+        "Culture"
+      ],
+      "consequences": [
+        "Disclosure Intention (neg)",
+        "Adoption (neg)",
+        "Trust (neg)",
+        "Resistance"
+      ],
+      "mediators": [
+        "Trust",
+        "Perceived Risk"
+      ],
+      "moderators": [
+        "Gender",
+        "Age",
+        "Regulatory Environment",
+        "Benefits"
+      ],
+      "key_refs": [
+        "Smith et al. 1996 ISR",
+        "Malhotra et al. 2004 ISR",
+        "Xu et al. 2012 DSN"
+      ],
+      "trend": "rising_fast"
+    },
+    "Enjoyment": {
+      "name_en": "Perceived Enjoyment",
+      "name_zh": "感知愉悦",
+      "definition": "Extent to which using a system is perceived to be enjoyable (Davis et al., 1992)",
+      "definition_zh": "使用某系统时感受到的乐趣程度",
+      "dimensions": [
+        "Unidimensional"
+      ],
+      "scales": [
+        {
+          "name": "Davis et al. (1992)",
+          "items": 4,
+          "source": "IJMMS"
+        }
+      ],
+      "antecedents": [
+        "Ease of Use",
+        "Flow",
+        "Aesthetics",
+        "Interactivity",
+        "Novelty"
+      ],
+      "consequences": [
+        "Attitude",
+        "BI",
+        "Usage",
+        "Engagement",
+        "Continuance"
+      ],
+      "mediators": [
+        "Attitude"
+      ],
+      "moderators": [
+        "Technology Type",
+        "Gender"
+      ],
+      "key_refs": [
+        "Davis et al. 1992 IJMMS",
+        "van der Heijden 2004 ISR"
+      ],
+      "trend": "stable"
+    },
+    "Habit": {
+      "name_en": "Habit",
+      "name_zh": "习惯",
+      "definition": "Extent to which behavior is automatic (Limayem et al., 2007)",
+      "definition_zh": "行为自动化的程度",
+      "dimensions": [
+        "Frequency",
+        "Recency",
+        "Automaticity"
+      ],
+      "scales": [
+        {
+          "name": "Limayem et al. (2007)",
+          "items": 4,
+          "source": "MISQ"
+        },
+        {
+          "name": "Kim & Malhotra (2005)",
+          "items": 3,
+          "source": "DSS"
+        }
+      ],
+      "antecedents": [
+        "Past Behavior Frequency",
+        "Satisfaction",
+        "Stable Context",
+        "Facilitating Conditions"
+      ],
+      "consequences": [
+        "Continued Use",
+        "Loyalty",
+        "Reduced Deliberation",
+        "Resistance to Change"
+      ],
+      "mediators": [],
+      "moderators": [
+        "Intention",
+        "Disruption",
+        "Ambient Stimuli"
+      ],
+      "key_refs": [
+        "Limayem et al. 2007 MISQ",
+        "Kim & Malhotra 2005 DSS",
+        "Ortiz de Guinea & Markus 2009 MISQ"
+      ],
+      "trend": "rising"
+    },
+    "SNS Fatigue": {
+      "name_en": "SNS Fatigue",
+      "name_zh": "社交媒体疲劳",
+      "definition": "Subjective feeling of being fed up with social networking site use (Ravindran et al., 2014)",
+      "definition_zh": "对使用社交媒体感到厌倦的主观感受",
+      "dimensions": [
+        "Feature Fatigue",
+        "Information Fatigue",
+        "Social Fatigue",
+        "Communication Fatigue"
+      ],
+      "scales": [
+        {
+          "name": "Ravindran et al. (2014)",
+          "items": 16,
+          "source": "TM"
+        },
+        {
+          "name": "Yin et al. (2018)",
+          "items": 4,
+          "source": "CHB"
+        }
+      ],
+      "antecedents": [
+        "Overload",
+        "Privacy Concerns",
+        "Social Comparison",
+        "Compulsive Use",
+        "Notifications"
+      ],
+      "consequences": [
+        "Discontinuance",
+        "Reduced Engagement",
+        "Switching",
+        "Negative WOM",
+        "Detachment"
+      ],
+      "mediators": [
+        "Emotional Exhaustion",
+        "Dissatisfaction"
+      ],
+      "moderators": [
+        "Age",
+        "Gender",
+        "Platform Type",
+        "Addiction Level"
+      ],
+      "key_refs": [
+        "Ravindran et al. 2014 TM",
+        "Yin et al. 2018 CHB",
+        "Luqman et al. 2017 CHB"
+      ],
+      "trend": "rising_fast"
+    },
+    "Discontinuance": {
+      "name_en": "Discontinuance Intention",
+      "name_zh": "中断使用意向",
+      "definition": "Intention to stop or reduce use of a technology (Cao & Sun, 2018)",
+      "definition_zh": "停止或减少使用某技术的意向",
+      "dimensions": [
+        "Temporary Quitting",
+        "Permanent Abandonment",
+        "Reduced Use"
+      ],
+      "scales": [
+        {
+          "name": "Cao & Sun (2018)",
+          "items": 4,
+          "source": "I&amp;M"
+        },
+        {
+          "name": "Maier et al. (2015)",
+          "items": 3,
+          "source": "AMCIS"
+        }
+      ],
+      "antecedents": [
+        "SNS Fatigue",
+        "Dissatisfaction",
+        "Privacy Concerns",
+        "Social Comparison",
+        "Overload",
+        "Stress"
+      ],
+      "consequences": [
+        "Actual Quitting",
+        "Platform Migration",
+        "Usage Reduction"
+      ],
+      "mediators": [
+        "Fatigue",
+        "Burnout",
+        "Regret"
+      ],
+      "moderators": [
+        "Addiction",
+        "Switching Costs",
+        "Alternative Availability"
+      ],
+      "key_refs": [
+        "Cao & Sun 2018 I&amp;M",
+        "Maier et al. 2015 AMCIS",
+        "Ravindran et al. 2014 TM"
+      ],
+      "trend": "rising_fast"
+    },
+    "Personalization": {
+      "name_en": "Personalization",
+      "name_zh": "个性化",
+      "definition": "Tailoring services and products to individual user characteristics (Tam & Ho, 2006)",
+      "definition_zh": "根据用户个人特征定制服务和产品",
+      "dimensions": [
+        "Content Personalization",
+        "Interface Personalization",
+        "Recommendation Personalization"
+      ],
+      "scales": [
+        {
+          "name": "Tam & Ho (2006)",
+          "items": 3,
+          "source": "MISQ"
+        },
+        {
+          "name": "Li & Unger (2012)",
+          "items": 4,
+          "source": "DSS"
+        }
+      ],
+      "antecedents": [
+        "User Data Collection",
+        "AI/ML Capability",
+        "Profile Completeness"
+      ],
+      "consequences": [
+        "Satisfaction",
+        "Engagement",
+        "Purchase Intention",
+        "Privacy Concerns",
+        "Creepiness"
+      ],
+      "mediators": [
+        "Perceived Value",
+        "Relevance",
+        "Trust"
+      ],
+      "moderators": [
+        "Privacy Concerns",
+        "Transparency",
+        "User Control",
+        "Privacy Calculus"
+      ],
+      "key_refs": [
+        "Tam & Ho 2006 MISQ",
+        "Li & Unger 2012 DSS",
+        "Aguirre et al. 2015 JM"
+      ],
+      "trend": "rising_fast"
+    },
+    "Algorithm Aversion": {
+      "name_en": "Algorithm Aversion",
+      "name_zh": "算法厌恶",
+      "definition": "Tendency to discount algorithmic advice relative to identical human advice (Dietvorst et al., 2015)",
+      "definition_zh": "相对于同等人类建议，更不信任算法建议的倾向",
+      "dimensions": [
+        "General Aversion",
+        "Advice Discounting",
+        "Avoidance"
+      ],
+      "scales": [
+        {
+          "name": "Dietvorst et al. (2015)",
+          "items": "experimental",
+          "source": "JEPG"
+        },
+        {
+          "name": "Logg et al. (2019)",
+          "items": "experimental",
+          "source": "OBHDP"
+        }
+      ],
+      "antecedents": [
+        "Algorithm Errors Observed",
+        "Lack of Understanding",
+        "Loss of Control",
+        "Unfairness Perception"
+      ],
+      "consequences": [
+        "Resistance to AI",
+        "Reduced AI Use",
+        "Preference for Human",
+        "Distrust"
+      ],
+      "mediators": [
+        "Perceived Fairness",
+        "Trust",
+        "Understanding"
+      ],
+      "moderators": [
+        "Task Type",
+        "Error Visibility",
+        "Explanation Availability",
+        "Autonomy"
+      ],
+      "key_refs": [
+        "Dietvorst et al. 2015 JEPG",
+        "Logg et al. 2019 OBHDP",
+        "Mahmud et al. 2022 JBR"
+      ],
+      "trend": "rising_fast"
+    },
+    "IT Identity": {
+      "name_en": "IT Identity",
+      "name_zh": "IT身份认同",
+      "definition": "Extent to which an individual views IT use as integral to their sense of self (Carter & Grover, 2015)",
+      "definition_zh": "个人将IT使用视为自我认同不可或缺部分的程度",
+      "dimensions": [
+        "IT Dependence",
+        "IT Emotional Energy",
+        "IT Relatedness"
+      ],
+      "scales": [
+        {
+          "name": "Carter & Grover (2015)",
+          "items": 12,
+          "source": "MISQ"
+        }
+      ],
+      "antecedents": [
+        "IT Use Breadth",
+        "IT Use Depth",
+        "Self-Concept Fit",
+        "Social Influence"
+      ],
+      "consequences": [
+        "IT Use Behavior",
+        "Adaptation",
+        "Innovation",
+        "Continuance",
+        "Non-Use Anxiety"
+      ],
+      "mediators": [],
+      "moderators": [
+        "Technology Type",
+        "Voluntariness"
+      ],
+      "key_refs": [
+        "Carter & Grover 2015 MISQ",
+        "Carter et al. 2020 ISR",
+        "Steinicke et al. 2022"
+      ],
+      "trend": "rising"
+    },
+    "IT Mindfulness": {
+      "name_en": "IT Mindfulness",
+      "name_zh": "IT正念",
+      "definition": "IT-use specific mindfulness reflecting openness to novelty and alertness to context (Thatcher et al., 2018)",
+      "definition_zh": "IT使用中的正念，体现对新颖性的开放和对情境的警觉",
+      "dimensions": [
+        "IT Alertness",
+        "IT Openness",
+        "IT Focus"
+      ],
+      "scales": [
+        {
+          "name": "Thatcher et al. (2018)",
+          "items": 11,
+          "source": "MISQ"
+        }
+      ],
+      "antecedents": [
+        "Trait Mindfulness",
+        "Training",
+        "Encouragement"
+      ],
+      "consequences": [
+        "Better Performance",
+        "Less Technostress",
+        "Adaptive Use",
+        "Less Routine Errors"
+      ],
+      "mediators": [
+        "Cognitive Absorption"
+      ],
+      "moderators": [
+        "Task Complexity",
+        "Technology Maturity"
+      ],
+      "key_refs": [
+        "Thatcher et al. 2018 MISQ",
+        "Thatcher & Zimmer 2020 EJIS"
+      ],
+      "trend": "rising"
+    },
+    "IT Governance": {
+      "name_en": "IT Governance",
+      "name_zh": "IT治理",
+      "definition": "Specifying decision rights and accountability framework to encourage desirable IT behavior (Weill & Ross, 2004)",
+      "definition_zh": "明确决策权和问责框架以鼓励期望的IT行为",
+      "dimensions": [
+        "IT Decision Rights",
+        "IT Structures",
+        "IT Processes",
+        "IT Relational Mechanisms"
+      ],
+      "scales": [
+        {
+          "name": "Weill & Ross (2004)",
+          "items": "framework",
+          "source": "Book"
+        },
+        {
+          "name": "De Haes & Van Grembergen (2009)",
+          "items": 15,
+          "source": "ISJ"
+        }
+      ],
+      "antecedents": [
+        "Firm Size",
+        "Industry",
+        "IT Strategic Importance",
+        "Top Management Support"
+      ],
+      "consequences": [
+        "IT Alignment",
+        "IT Value",
+        "IT Performance",
+        "Business-IT Alignment"
+      ],
+      "mediators": [
+        "IT Alignment"
+      ],
+      "moderators": [
+        "Firm Size",
+        "Industry",
+        "IT Intensity"
+      ],
+      "key_refs": [
+        "Weill & Ross 2004 Book",
+        "De Haes & Van Grembergen 2009 ISJ",
+        "Sambamurthy & Zmud 2000 ISR"
+      ],
+      "trend": "stable"
+    },
+    "Knowledge Sharing": {
+      "name_en": "Knowledge Sharing",
+      "name_zh": "知识共享",
+      "definition": "Act of making knowledge available to others (Hendriks, 1999)",
+      "definition_zh": "使知识可供他人获取的行为",
+      "dimensions": [
+        "Explicit Sharing",
+        "Tacit Sharing",
+        "Community Participation"
+      ],
+      "scales": [
+        {
+          "name": "Bock et al. (2005)",
+          "items": 4,
+          "source": "MISQ"
+        },
+        {
+          "name": "Kankanhalli et al. (2005)",
+          "items": 4,
+          "source": "ISR"
+        }
+      ],
+      "antecedents": [
+        "Expected Reciprocity",
+        "Self-Efficacy",
+        "Enjoyment in Helping",
+        "Organizational Climate",
+        "Trust"
+      ],
+      "consequences": [
+        "Innovation",
+        "Performance",
+        "Team Effectiveness",
+        "Competitive Advantage"
+      ],
+      "mediators": [
+        "Motivation"
+      ],
+      "moderators": [
+        "IT Support",
+        "Organization Culture",
+        "Network Ties"
+      ],
+      "key_refs": [
+        "Bock et al. 2005 MISQ",
+        "Kankanhalli et al. 2005 ISR",
+        "Wasko & Faraj 2005 ISR"
+      ],
+      "trend": "declining"
+    },
+    "Digital Divide": {
+      "name_en": "Digital Divide",
+      "name_zh": "数字鸿沟",
+      "definition": "Gap between those with and without access to ICT (NTIA, 1999)",
+      "definition_zh": "有无信息通信技术接入者之间的差距",
+      "dimensions": [
+        "Access Divide",
+        "Skills Divide",
+        "Usage Divide",
+        "Outcome Divide"
+      ],
+      "scales": [
+        {
+          "name": "Wei et al. (2011)",
+          "items": "multi-level",
+          "source": "JCMC"
+        }
+      ],
+      "antecedents": [
+        "Income",
+        "Education",
+        "Age",
+        "Geography",
+        "Infrastructure"
+      ],
+      "consequences": [
+        "Information Access Gap",
+        "Employment Gap",
+        "Education Gap",
+        "Social Exclusion"
+      ],
+      "mediators": [
+        "Digital Literacy",
+        "Self-Efficacy"
+      ],
+      "moderators": [
+        "Government Policy",
+        "Infrastructure Investment",
+        "Education Programs"
+      ],
+      "key_refs": [
+        "NTIA 1999 Report",
+        "Wei et al. 2011 JCMC",
+        "Hargittai 2002 JCMC"
+      ],
+      "trend": "stable"
+    },
+    "IT Agility": {
+      "name_en": "IT Agility",
+      "name_zh": "IT敏捷性",
+      "definition": "Ability of IT to respond to environmental changes (Sambamurthy et al., 2003)",
+      "definition_zh": "IT应对环境变化的能力",
+      "dimensions": [
+        "IT Infrastructure Flexibility",
+        "IT Personnel Skills",
+        "IT Development Process"
+      ],
+      "scales": [
+        {
+          "name": "Lu & Ramamurthy (2011)",
+          "items": 12,
+          "source": "MISQ"
+        }
+      ],
+      "antecedents": [
+        "IT Investment",
+        "IT Capability",
+        "Organizational Learning",
+        "Entrepreneurial Alertness"
+      ],
+      "consequences": [
+        "Firm Agility",
+        "Competitive Advantage",
+        "Performance",
+        "Innovation"
+      ],
+      "mediators": [
+        "Firm Agility"
+      ],
+      "moderators": [
+        "Environmental Dynamism",
+        "Industry"
+      ],
+      "key_refs": [
+        "Sambamurthy et al. 2003 MISQ",
+        "Lu & Ramamurthy 2011 MISQ",
+        "Overby et al. 2006 I&amp;M"
+      ],
+      "trend": "rising"
+    },
+    "IT-Business Alignment": {
+      "name_en": "IT-Business Alignment",
+      "name_zh": "IT业务对齐",
+      "definition": "Degree of fit and integration between business and IT strategies (Henderson & Venkatraman, 1993)",
+      "definition_zh": "业务战略与IT战略之间的契合与整合程度",
+      "dimensions": [
+        "Strategic Alignment",
+        "Operational Alignment",
+        "Cultural Alignment"
+      ],
+      "scales": [
+        {
+          "name": "Reich & Benbasat (2000)",
+          "items": "qualitative",
+          "source": "MISQ"
+        },
+        {
+          "name": "Chan et al. (2006)",
+          "items": 8,
+          "source": "ISR"
+        }
+      ],
+      "antecedents": [
+        "Shared Domain Knowledge",
+        "IT Implementation Success",
+        "Communication",
+        "CEO-CIO Interaction"
+      ],
+      "consequences": [
+        "IT Value",
+        "Business Performance",
+        "Innovation",
+        "IS Effectiveness"
+      ],
+      "mediators": [],
+      "moderators": [
+        "Environmental Uncertainty",
+        "Firm Size",
+        "Industry"
+      ],
+      "key_refs": [
+        "Henderson & Venkatraman 1993 SMR",
+        "Reich & Benbasat 2000 MISQ",
+        "Chan et al. 2006 ISR"
+      ],
+      "trend": "stable"
+    }
+  }
+}

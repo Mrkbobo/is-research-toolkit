@@ -1,0 +1,11 @@
+# Large raw data files
+raw_papers.json
+full_papers.json
+theory_db.json
+theory_relationship_db.json
+test.html
+test.txt
+
+# Python cache
+__pycache__/
+*.pyc
